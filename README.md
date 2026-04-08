@@ -1,4 +1,4 @@
-deployed link:  [text][https://lucaslab.netlify.app/]
+deployed link:  [Link][https://lucaslab.netlify.app/]
 
 
 
